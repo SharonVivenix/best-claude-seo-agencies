@@ -143,3 +143,11 @@ Corrections need a URL on the vendor's own site. See [CONTRIBUTING.md](CONTRIBUT
 ## Notes
 
 Vendor facts were checked on each vendor's live site on 29 October 2026 and will drift. Crawler names follow Anthropic's own documentation, which lists `Claude-SearchBot` and not `Claude-Web`. Nothing here is a paid placement.
+
+## Related repositories
+
+- [best-claude-seo-tracking-tools](https://github.com/SharonVivenix/best-claude-seo-tracking-tools): Best Claude SEO tracking tools compared, plus a Python tracker for Claude web search answers and a Java share of voice report.
+- [best-generative-optimization-tools](https://github.com/SharonVivenix/best-generative-optimization-tools): Best generative optimization tools as a YAML dataset with a Python CLI that picks a plan by rung, budget and engine count.
+- [best-grok-tracking-tools](https://github.com/SharonVivenix/best-grok-tracking-tools): Best Grok tracking tools priced by the plan that really includes Grok, plus a stdlib Python tracker built on the xAI API.
+- [best-llm-tracking-tools](https://github.com/SharonVivenix/best-llm-tracking-tools): Best LLM tracking tools compared by sample size and cost per 1,000 answers, plus Python to put error bars on visibility scores.
+- [best-peec-ai-alternatives](https://github.com/SharonVivenix/best-peec-ai-alternatives): Best Peec AI alternatives as data, plus a Python solver for the cheapest plan that covers the AI engines you need.
